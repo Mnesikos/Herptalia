@@ -1,0 +1,13 @@
+{
+  "conservation_status.herptalia.american_alligator": "Americas",
+  "entity.herptalia.american_alligator": "American Alligator",
+  "informational_blurb.herptalia.american_alligator": "pretend I wrote out a long informational blurb here",
+  "item.herptalia.american_alligator_egg": "American Alligator Egg",
+  "item.herptalia.american_alligator_spawn_egg": "American Alligator Spawn Egg",
+  "range.herptalia.american_alligator": "Reptile",
+  "scientific.herptalia.american_alligator": "Alligator mississippiensis",
+  "taxonomic_class.herptalia.american_alligator": "Least Concern",
+  "variant.herptalia.american_alligator_0": "Mississippi",
+  "variant.herptalia.american_alligator_1": "Florida",
+  "variant.herptalia.american_alligator_2": "Everglade"
+}

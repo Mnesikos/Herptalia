@@ -19,6 +19,9 @@ public class HerpModelLayers {
     public static final Set<ModelLayerLocation> ALL_MODELS = Sets.newHashSet();
     public static final List<Tuple<ModelLayerLocation, Supplier<LayerDefinition>>> MODEL_LAYERS_LIST = new ArrayList<>();
 
+    public static final ModelLayerLocation AMERICAN_ALLIGATOR_ADULT = register("american_alligator", "adult", AmericanAlligatorModel.Adult::createBodyLayer);
+    public static final ModelLayerLocation AMERICAN_ALLIGATOR_CHILD = register("american_alligator", "child", AmericanAlligatorModel.Child::createBodyLayer);
+
     public HerpModelLayers() {
     }
 

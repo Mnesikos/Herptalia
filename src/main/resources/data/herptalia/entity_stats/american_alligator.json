@@ -1,0 +1,20 @@
+{
+  "temperament": "territorial",
+  "kibble": "zawa:carnivore_kibble",
+  "size": "large",
+  "fertility": "high",
+  "breeding_item": "minecraft:porkchop",
+  "litter_size": {
+    "min": 4,
+    "max": 5
+  },
+  "diet": "zawa:large_carnivore",
+  "speed": "medium",
+  "enrichment": {
+    "zawa:blocks": [
+      "zawa:heat_rock",
+      "zawa:heat_lamp"
+    ]
+  },
+  "variant_count": 3
+}

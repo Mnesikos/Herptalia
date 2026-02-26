@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "herptalia:item/american_alligator_spawn_egg"
+  }
+}
